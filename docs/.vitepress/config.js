@@ -85,15 +85,17 @@ export default defineConfig({
       },
       {
         text: '功能说明',
+        base: '/guide/',
         items: [
-          { text: '网络模式切换', link: '/guide/network-modes' },
-          { text: '字体设置与自定义', link: '/guide/font-settings' },
-          { text: '数据源说明', link: '/guide/data-source' },
-          { text: '音频响度平衡', link: '/guide/volume-normalization' },
-          { text: '音频输出设备', link: '/guide/audio-output-device' },
-          { text: '输出设备变化自动暂停', link: '/guide/auto-pause-on-output-device-change' },
-          { text: '歌词复制', link: '/guide/lyrics-copy' },
-          { text: 'RPC地址', link: '/guide/rpc-api-base-url' },
+          { text: '网络模式切换', link: 'network-modes' },
+          { text: '字体设置与自定义', link: 'font-settings' },
+          { text: '数据源说明', link: 'data-source' },
+          { text: '音频响度平衡', link: 'volume-normalization' },
+          { text: '音频输出设备', link: 'audio-output-device' },
+          { text: '输出设备变化自动暂停', link: 'auto-pause-on-output-device-change' },
+          { text: '歌词复制', link: 'lyrics-copy' },
+          { text: 'RPC地址', link: 'rpc-api-base-url' },
+          { text: '插件市场设置', link: 'extension-market-settings' },
         ]
       },
       {
